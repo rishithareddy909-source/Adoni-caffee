@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ADONI BREW CAFÉ — Artisanal Coffee &amp; Warmth in Adoni</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#d3c3c0",
+            "surface-bright": "#fdf9f3",
+            "on-error": "#ffffff",
+            "primary-fixed-dim": "#e3beb8",
+            "inverse-surface": "#31302d",
+            "surface": "#fdf9f3",
+            "on-secondary-container": "#78491d",
+            "primary-fixed": "#ffdad4",
+            "on-primary-fixed-variant": "#5b403c",
+            "on-surface": "#1c1c18",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#ebe8e2",
+            "primary": "#271310",
+            "error": "#ba1a1a",
+            "surface-variant": "#e6e2dc",
+            "tertiary": "#28130e",
+            "surface-container-lowest": "#ffffff",
+            "on-surface-variant": "#504442",
+            "outline": "#827472",
+            "on-tertiary-container": "#b08c85",
+            "tertiary-container": "#3f2721",
+            "on-tertiary-fixed": "#2b1611",
+            "surface-dim": "#dddad4",
+            "secondary-fixed": "#ffdcc2",
+            "error-container": "#ffdad6",
+            "background": "#fdf9f3",
+            "on-primary-container": "#ae8d87",
+            "secondary-fixed-dim": "#fab983",
+            "on-secondary-fixed-variant": "#683c11",
+            "secondary-container": "#febc85",
+            "tertiary-fixed-dim": "#e5beb5",
+            "on-tertiary-fixed-variant": "#5c403a",
+            "inverse-primary": "#e3beb8",
+            "surface-tint": "#745853",
+            "tertiary-fixed": "#ffdad2",
+            "secondary": "#845326",
+            "on-primary": "#ffffff",
+            "surface-container": "#f1ede7",
+            "inverse-on-surface": "#f4f0ea",
+            "on-secondary-fixed": "#2e1500",
+            "on-error-container": "#93000a",
+            "on-primary-fixed": "#2b1613",
+            "surface-container-low": "#f7f3ed",
+            "on-background": "#1c1c18",
+            "surface-container-highest": "#e6e2dc",
+            "primary-container": "#3e2723",
+            "on-tertiary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "2rem",
+            "space-xl": "4rem",
+            "margin": "2rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["EB Garamond"],
+            "body-md": ["Inter"],
+            "headline-lg-mobile": ["EB Garamond"],
+            "body-sm": ["Inter"],
+            "label-sm": ["Inter"],
+            "display-lg-mobile": ["EB Garamond"],
+            "display-lg": ["EB Garamond"],
+            "headline-md": ["EB Garamond"],
+            "title-md": ["Inter"],
+            "title-lg": ["Inter"],
+            "headline-sm": ["EB Garamond"],
+            "label-lg": ["Inter"],
+            "body-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .ambient-shadow {
+      box-shadow: 0 8px 24px rgba(62, 39, 35, 0.06);
+    }
+    .ambient-shadow-hover:hover {
+      box-shadow: 0 12px 32px rgba(62, 39, 35, 0.1);
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-fixed">
+<!-- 1. NAVIGATION BAR (TopAppBar) -->
+<header class="sticky top-0 z-40 w-full bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-8 py-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3 group" href="#home">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="local_cafe">local_cafe</span>
+<span class="font-headline-sm text-headline-sm text-primary dark:text-inverse-primary tracking-tight font-bold">ADONI BREW CAFÉ</span>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+<a class="nav-link font-label-lg text-label-lg text-secondary dark:text-secondary-fixed font-semibold hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#home">Home</a>
+<a class="nav-link font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#about">About</a>
+<a class="nav-link font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#menu">Menu</a>
+<a class="nav-link font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#gallery">Gallery</a>
+<a class="nav-link font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<!-- Trailing Action & Mobile Toggle -->
+<div class="flex items-center gap-3">
+<button class="inline-flex items-center gap-2 bg-secondary text-on-secondary font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 ambient-shadow" id="open-order-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="shopping_bag">shopping_bag</span>
+<span>Order Now</span>
+<span class="hidden ml-1 px-1.5 py-0.5 text-[11px] rounded-full bg-surface text-primary font-semibold" id="cart-count-badge">0</span>
+</button>
+<button aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-primary hover:bg-surface-container transition-colors" id="mobile-menu-toggle" type="button">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Dropdown Menu -->
+<div class="hidden md:hidden bg-surface-container-low px-8 py-6 space-y-4" id="mobile-menu">
+<a class="block font-label-lg text-label-lg text-secondary font-semibold" href="#home">Home</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-secondary" href="#about">About</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-secondary" href="#menu">Menu</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-secondary" href="#gallery">Gallery</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-secondary" href="#contact">Contact</a>
+</div>
+</header>
+<main>
+<!-- 2. HERO SECTION -->
+<section class="bg-surface pt-12 pb-20 md:py-24" id="home">
+<div class="max-w-7xl mx-auto px-5 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 space-y-6 reveal visible">
+<span class="inline-block font-label-sm text-label-sm text-secondary bg-surface-container px-3 py-1.5 rounded-lg">ADONI, ANDHRA PRADESH</span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary-container">
+            Coffee Made with Love.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Slow down, sip something beautiful and enjoy every moment at Adoni Brew Café.
+          </p>
+<div class="flex flex-wrap gap-4 pt-2">
+<a class="inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-7 py-3.5 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 ambient-shadow" href="#menu">
+              Explore Menu
+            </a>
+<a class="inline-flex items-center justify-center border border-outline-variant text-primary-container font-label-lg text-label-lg px-7 py-3.5 rounded-lg hover:bg-surface-container transition-all duration-200 active:scale-95" href="#about">
+              Discover Our Café
+            </a>
+</div>
+</div>
+<div class="lg:col-span-6 reveal visible">
+<div class="relative rounded-xl overflow-hidden ambient-shadow bg-surface-container">
+<img class="w-full h-[380px] md:h-[520px] object-cover" data-alt="An artisanal ceramic cup of freshly poured latte with delicate rosetta latte art resting on a warm travertine stone table, bathed in soft golden morning sunlight. The background features warm beige linen, a subtle brass spoon, and soft-focus café greenery. Minimalist luxury editorial photography with a warm cream, deep espresso brown, and caramel color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKRRODEGB0dUpYEeilzOjR38KBqGtPN2qqR9C00hLU6drTBtmO8P79aw0aSysdJYfCxZ2tSAYfz4WDBcv7dh1Bd6_9Ww553cUCL_LuFQ6fKx0hNZcBr9vOhG_fyQJSZIPGt_45_thzIJjKOEltCSLwJQ9KsSwIfXIUYVMaxFWHb2wnYXpIA9_oOn5z9ILUcGRkmZfMgNwmlrth6F3P3sfsEF-7sWIbL9szfFLJeV0"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. ABOUT OUR CAFÉ -->
+<section class="bg-surface-container-low py-20 md:py-28" id="about">
+<div class="max-w-7xl mx-auto px-5 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 order-2 lg:order-1 reveal">
+<div class="rounded-xl overflow-hidden ambient-shadow bg-surface-container">
+<img class="w-full h-[360px] md:h-[480px] object-cover" data-alt="A serene, sunlit minimalist luxury café interior featuring warm oak wood tables, cream plaster walls, soft beige upholstered seating, and handcrafted ceramic vessels on floating shelves. Natural afternoon light streams through tall windows, creating gentle shadows. Editorial architectural photography with a calm, inviting atmosphere in cream, beige, and rich coffee brown tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6cnNpGrTh6fcs8JnrMOR3_s0E2BHauvAEjG9z47D_CFK6_nzPfvGydbTbMjB4f2UEanAjXv4m8b0DVu4Q8aIBOnxir4UxSO0sN-LST77vCtU2bwiWX6_Pl2OpL-ef_hXpQm6eHFgKBD4HYr23BK9_jV6D_asuVsg4k0iBVnmQQ584ZKYEFVHjju3MPK7zZXTq0A28V0qKH6gA6aU0iow8yKzfxzcEDZNPWk4tSGQ"/>
+</div>
+</div>
+<div class="lg:col-span-6 order-1 lg:order-2 space-y-6 reveal">
+<span class="font-label-sm text-label-sm text-secondary">OUR STORY</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container">
+            More Than Just Coffee.
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Nestled in the heart of Adoni, Andhra Pradesh, Adoni Brew Café was created as a tranquil sanctuary where unhurried conversations meet thoughtfully crafted coffee. Every cup is brewed from carefully selected beans, paired with freshly baked treats and savory bites.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Whether you are stopping by for a quiet morning espresso, catching up with friends over cold coffee, or lingering with a warm chocolate brownie, our space is designed to make you feel effortlessly at home.
+          </p>
+<div class="grid grid-cols-2 gap-6 pt-4">
+<div class="bg-surface p-5 rounded-xl ambient-shadow">
+<p class="font-headline-sm text-headline-sm text-primary-container">100%</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Freshly Roasted Arabica</p>
+</div>
+<div class="bg-surface p-5 rounded-xl ambient-shadow">
+<p class="font-headline-sm text-headline-sm text-primary-container">Daily</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Handcrafted Pastries &amp; Snacks</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. OUR MENU -->
+<section class="bg-surface py-20 md:py-28" id="menu">
+<div class="max-w-7xl mx-auto px-5 md:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+<div class="space-y-3">
+<span class="font-label-sm text-label-sm text-secondary">CURATED SELECTION</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container">
+              Our Menu
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+              Crafted to order. Click any price to customize it for your café demo, and add items to your order bag.
+            </p>
+</div>
+<button class="self-start md:self-auto inline-flex items-center gap-2 border border-outline-variant text-primary-container font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:bg-surface-container transition-colors" id="menu-open-drawer-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="shopping_bag">shopping_bag</span>
+<span>View Order (<span id="menu-cart-count">0</span>)</span>
+</button>
+</div>
+<!-- Menu Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="menu-grid">
+<!-- Menu items rendered by JS -->
+</div>
+</div>
+</section>
+<!-- 5. OUR SPECIALITY -->
+<section class="bg-surface-container-low py-20 md:py-28" id="speciality">
+<div class="max-w-7xl mx-auto px-5 md:px-8">
+<div class="text-center max-w-2xl mx-auto space-y-4 mb-14 reveal">
+<span class="font-label-sm text-label-sm text-secondary">SIGNATURE CRAFT</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container">
+            Every Cup Tells a Story.
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            From slow-dripped single-origin pours to velvety espresso classics, our baristas honor every stage of the roast.
+          </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<div class="lg:col-span-7 rounded-xl overflow-hidden ambient-shadow bg-surface-container reveal">
+<img class="w-full h-[360px] md:h-[460px] object-cover" data-alt="Close-up editorial photograph of rich, golden-crema espresso being extracted from a brushed brass portafilter into a warm cream ceramic demitasse cup. Soft steam rises gently against a warm beige and coffee-brown backdrop. High-end minimalist luxury coffee photography with natural side lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDctVA5RBZRR9FJnbR_js6duJLJ7FsWvsTzGpNptrJrD5hzISN60NgpcttxKj9b2Rgcnr3gdvluWyEp-lQfTpwi34rLZ6d4E2x9_VdLCL2xD4G3G796bnS-U1Kktpc9lHFbcjLTaOUUIIl5qTs-8Zsp3TsIJgxYH2sjCYLQXMF2Erm7itTa4Rh8o-3kyQJ6msfTo745qZdgQswLwV4zvuwxjEzv0uqYv1JrOs-f7aw"/>
+</div>
+<div class="lg:col-span-5 flex flex-col justify-between gap-6 reveal">
+<div class="rounded-xl overflow-hidden ambient-shadow bg-surface-container flex-1">
+<img class="w-full h-56 md:h-64 object-cover" data-alt="A pour-over glass carafe filled with amber-hued specialty filter coffee resting on a warm wooden tray beside a small ceramic bowl of roasted coffee beans. Soft morning light, cream linen napkin, minimalist luxury café aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4WJjSL2XozCRFNbi-Q66PBGFtUEYhdCvMpWnoUaBdWKozM5vKR6orwaKdFjjCmz-sJUlm1WEfHMa_gSRh4u9qYdCPAVvcRVBiPNkmunEsneEIakArZmAfo7HSXkJjCvGEdE5tAG1wgd3XoQudJZXlItFz0pBjiRZqE8STql20ms2bXigAR5TfcjkZ44oKaHWTrBUnowMSKyIVxP__pl1m8nwON1m97T7zU6OfpqI"/>
+</div>
+<div class="bg-surface p-8 rounded-xl ambient-shadow space-y-3">
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Signature Adoni Roast</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Medium-dark roasted with notes of toasted hazelnut, dark cocoa, and warm caramel—balanced for both black coffee purists and milk-based classics.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. PHOTO GALLERY -->
+<section class="bg-surface py-20 md:py-28" id="gallery">
+<div class="max-w-7xl mx-auto px-5 md:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-secondary">VISUAL JOURNAL</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container">
+              Moments at the Café
+            </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+            A glimpse into our daily pours, warm pastries, and sunlit corners in Adoni.
+          </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+<div class="col-span-2 row-span-2 rounded-xl overflow-hidden ambient-shadow reveal">
+<img class="w-full h-full min-h-[300px] md:min-h-[420px] object-cover hover:scale-105 transition-transform duration-500" data-alt="Overhead flat-lay of two artisanal cappuccinos in speckled cream ceramic cups, a flaky croissant on a stoneware plate, and an open linen-bound book on a warm oak café table. Soft natural window light, minimalist luxury aesthetic in cream, beige, and espresso brown." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDozYVrcVc-3lYiIvy30nKMi-4ac7H9oxl70tZXIs2ffQx6NavEuH52DLXpGWVxZO90B-RXRXE1x0jYTJejp1Whu6e24SXVnPckGnBtLcNAPkBMhotK4QREQp4Yx4GUWSymomUqQoxkR8AToQtD8zlX96CenGlZl2eka5Mqy0CXrYGiyx32Wqys_4ZqOuNHYL-oreFl4OYIqkUphZY6MDqeTHY1qwbY7Am7MiJJRAM"/>
+</div>
+<div class="rounded-xl overflow-hidden ambient-shadow reveal">
+<img class="w-full h-48 md:h-52 object-cover hover:scale-105 transition-transform duration-500" data-alt="A rich, fudgy chocolate brownie dusted with cocoa powder served on a handmade beige ceramic plate with a brass fork. Warm, soft-focus café background, minimalist luxury food photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbfjJWYfvYmvl7sUeluLqutvwnNwIY0lNpc2EXaKlmuBNeOGHgDM8FD4WApYZ23MpT6OzJ5J_qaHoIouD8CEPZ4Zt6a1bGmJghU6T0FMpYRjm7_xA8ClUea38n5iE1da_2DPGu4LReyEMZ9TkEK5yZqqpyeKFKKfqGCTGnAvGqBTMAGIzExhXjGjgIoW7h1Zl5RaWVr8e6R6brqdqnFbB78neo4uw9KtC6_gmLx6k"/>
+</div>
+<div class="rounded-xl overflow-hidden ambient-shadow reveal">
+<img class="w-full h-48 md:h-52 object-cover hover:scale-105 transition-transform duration-500" data-alt="A tall glass of iced coffee with swirling caramel-toned milk cascading through dark espresso and crystal-clear ice cubes on a travertine coaster. Bright, airy cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdH1p5tlIvdITdZEfIMgRwQnWTg87Ygl1kN-bFCZou5leDWAM--oKS-ajK_yo4eZ0MIZXtETMBbIKTG7TN2bdTS_DXLLOwZQ-b2kIGC0xXqtKIL9YLO4z19k7_uEzB7GY8oE4P4o4tCfbm-vi84u8boqmvsF9IObgHDFwtWBntHyj155y_PWpLmzNG4gBhCqwYOTpmeSl_QOtD5WWbmiuX08cvID2V4CjSrTeR36E"/>
+</div>
+<div class="col-span-2 rounded-xl overflow-hidden ambient-shadow reveal">
+<img class="w-full h-48 md:h-52 object-cover hover:scale-105 transition-transform duration-500" data-alt="A barista's hands gently pouring steamed microfoam milk from a matte steel pitcher into a warm brown ceramic cup. Soft-focus espresso bar in the background, warm cream and caramel tones, editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbxkE_Z3K0Q9mHHMKgylrhe3ny5nzDWzQHrc804IO-q7IOuLMAyNPx13T6U6ocBSCtBxBAc1LEIminXa_jWjJx9o_6KMTa9FnQdhdMlWtmkY61QHvhAipuXzLoAl6IKKwpHnKPBP_sMDnto9tmtCqo9FQwok8AH3iwhyhXkY5SMBCt9v5LZKmZO01eyKsdAGXh4or43yApcVFiblGNss8A-31fKabEqiLpjqhHKyw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. CUSTOMER EXPERIENCE -->
+<section class="bg-surface-container-low py-20 md:py-24">
+<div class="max-w-7xl mx-auto px-5 md:px-8">
+<div class="text-center max-w-xl mx-auto space-y-3 mb-14 reveal">
+<span class="font-label-sm text-label-sm text-secondary">THE ADONI BREW PROMISE</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container">
+            Crafted for Calm
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface p-8 rounded-xl ambient-shadow space-y-4 reveal">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Cozy Ambience</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Warm natural textures, soft acoustic playlists, and sunlit seating designed for unhurried mornings and relaxed evenings.
+            </p>
+</div>
+<div class="bg-surface p-8 rounded-xl ambient-shadow space-y-4 reveal">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="coffee">coffee</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Fresh Coffee</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Every espresso shot and cold brew is prepared fresh to order using carefully sourced beans for clean, aromatic flavor.
+            </p>
+</div>
+<div class="bg-surface p-8 rounded-xl ambient-shadow space-y-4 reveal">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="volunteer_activism">volunteer_activism</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Friendly Service</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Attentive, warm hospitality from baristas who care about your cup just as much as your comfort.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. LOCATION AND CONTACT -->
+<section class="bg-surface py-20 md:py-28" id="contact">
+<div class="max-w-7xl mx-auto px-5 md:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left: Location, Hours, Map, WhatsApp -->
+<div class="lg:col-span-6 space-y-8 reveal">
+<div class="space-y-3">
+<span class="font-label-sm text-label-sm text-secondary">VISIT US</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container">
+              Find Us in Adoni
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Adoni, Andhra Pradesh, India
+            </p>
+</div>
+<!-- Map Placeholder -->
+<div class="rounded-xl overflow-hidden ambient-shadow bg-surface-container">
+<img class="w-full h-64 object-cover" data-alt="Clean, minimalist architectural map illustration of Adoni, Andhra Pradesh, India, styled in warm cream, soft beige, and subtle espresso brown linework with a caramel location pin." data-location="Adoni, Andhra Pradesh, India" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlM0BRo_cxq9d4zh-JDB62tYECURjoqIoxaWxw5vjrx290dZHDYsUbApr6Qg2kkgqc_ObSoqgPgDZXzcwAZxycj6G0EOSQpD3iaV7K8iin0QAVlRELbe9MteZ7QnEb5BXbEgue1WlFE_sQYOdjMJo4H45ojFMpe1ui-tAUIbG91gr_45_WDu8nyYH9XGygF3Zu0RJeoMKJ64HEVuc72zNXhAxNPz0KZz5yspKSybU"/>
+</div>
+<!-- Editable Contact & Hours -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="bg-surface-container-low p-5 rounded-xl space-y-2">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-[20px]" data-icon="call">call</span>
+<span class="font-label-sm text-label-sm">PHONE &amp; EMAIL</span>
+</div>
+<p class="font-body-sm text-body-sm text-primary-container focus:outline-none focus:ring-1 focus:ring-secondary rounded px-1" contenteditable="true">+91 98765 43210</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-secondary rounded px-1" contenteditable="true">hello@adonibrewcafe.com</p>
+</div>
+<div class="bg-surface-container-low p-5 rounded-xl space-y-2">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-[20px]" data-icon="schedule">schedule</span>
+<span class="font-label-sm text-label-sm">OPENING HOURS</span>
+</div>
+<p class="font-body-sm text-body-sm text-primary-container">Mon – Sun: 8:00 AM – 10:30 PM</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Open all days</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 bg-secondary text-on-secondary font-label-lg text-label-lg px-6 py-3.5 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 ambient-shadow" href="https://wa.me/919876543210?text=Hello%20Adoni%20Brew%20Caf%C3%A9%2C%20I%20would%20like%20to%20inquire%20about%20a%20table%20or%20order." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+<span>Chat on WhatsApp</span>
+</a>
+</div>
+<!-- Right: Table Reservation Form -->
+<div class="lg:col-span-6 reveal">
+<div class="bg-surface-container-low p-8 md:p-10 rounded-xl ambient-shadow space-y-6">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-secondary">RESERVATIONS</span>
+<h3 class="font-headline-md text-headline-md text-primary-container">Reserve a Table</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Planning a quiet coffee date or a small gathering? Book your table in advance.
+              </p>
+</div>
+<form class="space-y-5" id="reservation-form">
+<div>
+<label class="block font-label-sm text-label-sm text-primary-container mb-1.5" for="res-name">Full Name</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body-sm text-body-sm text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary" id="res-name" placeholder="Your name" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm text-primary-container mb-1.5" for="res-date">Date</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body-sm text-body-sm text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary" id="res-date" required="" type="date"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-primary-container mb-1.5" for="res-time">Time</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body-sm text-body-sm text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary" id="res-time" required="" type="time"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-primary-container mb-1.5" for="res-guests">Number of Guests</label>
+<select class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body-sm text-body-sm text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary" id="res-guests">
+<option value="1">1 Guest</option>
+<option selected="" value="2">2 Guests</option>
+<option value="4">4 Guests</option>
+<option value="6">6+ Guests</option>
+</select>
+</div>
+<button class="w-full bg-secondary text-on-secondary font-label-lg text-label-lg py-3.5 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 ambient-shadow" type="submit">
+                Confirm Reservation
+              </button>
+</form>
+<div class="hidden bg-surface p-5 rounded-lg border border-outline-variant flex items-start gap-3" id="reservation-success">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<div>
+<p class="font-title-md text-title-md text-primary-container">Table Reserved</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="reservation-summary"></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 9. FOOTER -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-8 py-8 gap-6">
+<div class="space-y-1 text-center md:text-left">
+<p class="font-headline-sm text-headline-sm text-primary dark:text-inverse-primary tracking-tight">ADONI BREW CAFÉ</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Adoni, Andhra Pradesh, India • +91 98765 43210</p>
+</div>
+<nav aria-label="Footer Navigation" class="flex flex-wrap justify-center gap-6">
+<a class="font-body-sm text-body-sm text-secondary dark:text-secondary-fixed font-semibold hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#home">Home</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#about">About</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#menu">Menu</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#gallery">Gallery</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center md:text-right">
+        © 2025 ADONI BREW CAFÉ. All rights reserved.
+      </p>
+</div>
+</footer>
+<!-- ONLINE ORDERING DEMO DRAWER -->
+<div class="hidden fixed inset-0 z-50 bg-primary/30 backdrop-blur-sm transition-opacity" id="order-drawer-backdrop">
+<aside class="fixed right-0 top-0 h-full w-full max-w-md bg-surface shadow-2xl flex flex-col justify-between p-6 md:p-8 overflow-y-auto">
+<div>
+<div class="flex items-center justify-between pb-6 border-b border-outline-variant/40">
+<div>
+<span class="font-label-sm text-label-sm text-secondary">ONLINE ORDERING DEMO</span>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Your Order</h3>
+</div>
+<button aria-label="Close Order Drawer" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container" id="close-order-btn" type="button">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<div class="py-6 space-y-4" id="order-items-container">
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center py-8">Your order bag is empty. Add items from our menu.</p>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/40 space-y-4">
+<div class="flex justify-between items-center">
+<span class="font-title-md text-title-md text-on-surface-variant">Total</span>
+<span class="font-headline-sm text-headline-sm text-primary-container" id="order-total">₹0</span>
+</div>
+<button class="w-full bg-secondary text-on-secondary font-label-lg text-label-lg py-3.5 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 ambient-shadow disabled:opacity-50" disabled="" id="checkout-demo-btn" type="button">
+          Place Demo Order
+        </button>
+<div class="hidden bg-surface-container-low p-4 rounded-lg flex items-start gap-3" id="checkout-confirmation">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<div>
+<p class="font-title-md text-title-md text-primary-container">Order Received!</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Thank you for testing the Adoni Brew Café online ordering demo.</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<script>
+    const menuItems = [
+      { id: 1, name: "Cappuccino", price: 160, desc: "Rich espresso topped with velvety steamed milk and delicate microfoam.", alt: "A warm ceramic cup of classic cappuccino with creamy microfoam and a dusting of cocoa on a cream saucer, soft morning sunlight, minimalist luxury café photography." },
+      { id: 2, name: "Espresso", price: 120, desc: "Pure, concentrated single-origin shot with a rich golden crema.", alt: "A small cream demitasse cup of freshly pulled espresso with thick golden-brown crema on a travertine stone surface, warm minimalist luxury lighting." },
+      { id: 3, name: "Cafe Latte", price: 180, desc: "Smooth double espresso balanced with silky steamed milk.", alt: "A tall ceramic glass of café latte with layered steamed milk and rosetta art on a warm beige table, soft editorial café lighting." },
+      { id: 4, name: "Cold Coffee", price: 190, desc: "Chilled, creamy blended coffee with a hint of vanilla and cocoa.", alt: "A tall glass of frothy iced cold coffee topped with a swirl of cream on a warm wooden coaster, sunlit minimalist café setting." },
+      { id: 5, name: "Mocha", price: 200, desc: "Artisanal espresso melted with dark chocolate and steamed milk.", alt: "A warm mug of café mocha with rich dark chocolate drizzle over velvety milk foam, resting on a cream linen napkin." },
+      { id: 6, name: "Iced Coffee", price: 170, desc: "Crisp double espresso poured over crystal ice and chilled milk.", alt: "A clear glass of iced coffee with espresso swirling into cold milk over ice cubes, warm cream and beige minimalist background." },
+      { id: 7, name: "Chocolate Brownie", price: 150, desc: "Warm, fudgy dark chocolate brownie with a crisp, flaky crust.", alt: "A square of rich, fudgy dark chocolate brownie served on a handcrafted beige stoneware plate with a brass fork, soft café lighting." },
+      { id: 8, name: "Sandwiches", price: 210, desc: "Toasted artisanal bread layered with fresh greens, herbs, and cheese.", alt: "Gourmet toasted café sandwiches cut neatly on a warm wooden board with fresh herbs, minimalist luxury food photography in cream and beige tones." },
+      { id: 9, name: "French Fries", price: 140, desc: "Golden, crisp-cut potatoes lightly seasoned with sea salt and herbs.", alt: "Crispy golden French fries served in a ceramic bowl lined with parchment paper beside a small ramekin, warm sunlit café table." }
+    ];
+
+    const cart = {};
+    const menuGrid = document.getElementById("menu-grid");
+    const orderDrawer = document.getElementById("order-drawer-backdrop");
+    const orderItemsContainer = document.getElementById("order-items-container");
+    const orderTotalEl = document.getElementById("order-total");
+    const cartCountBadge = document.getElementById("cart-count-badge");
+    const menuCartCount = document.getElementById("menu-cart-count");
+    const checkoutBtn = document.getElementById("checkout-demo-btn");
+    const checkoutConfirm = document.getElementById("checkout-confirmation");
+
+    function renderMenu() {
+      menuGrid.innerHTML = menuItems.map(item => `
+        <article class="bg-surface-container-low rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300 flex flex-col justify-between reveal visible">
+          <div>
+            <img src="placeholder" data-alt="${item.alt}" class="w-full h-52 object-cover bg-surface-container">
+            <div class="p-6 space-y-2">
+              <div class="flex justify-between items-baseline gap-2">
+                <h3 class="font-headline-sm text-headline-sm text-primary-container">${item.name}</h3>
+                <div class="flex items-center font-title-md text-title-md text-secondary">
+                  <span>₹</span>
+                  <span contenteditable="true" data-price-id="${item.id}" class="price-edit px-1 rounded focus:outline-none focus:ring-1 focus:ring-secondary">${item.price}</span>
+                </div>
+              </div>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">${item.desc}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="addToCart(${item.id})" class="w-full bg-secondary text-on-secondary font-label-lg text-label-lg py-2.5 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95">
+              Add to Order
+            </button>
+          </div>
+        </article>
+      `).join("");
+
+      document.querySelectorAll(".price-edit").forEach(el => {
+        el.addEventListener("blur", (e) => {
+          const id = Number(e.target.dataset.priceId);
+          const val = parseInt(e.target.textContent.replace(/\D/g, ""), 10);
+          const item = menuItems.find(m => m.id === id);
+          if (item && !isNaN(val) && val > 0) {
+            item.price = val;
+            e.target.textContent = val;
+            renderCart();
+          } else if (item) {
+            e.target.textContent = item.price;
+          }
+        });
+      });
+    }
+
+    window.addToCart = function(id) {
+      cart[id] = (cart[id] || 0) + 1;
+      checkoutConfirm.classList.add("hidden");
+      renderCart();
+      openDrawer();
+    };
+
+    window.updateQty = function(id, delta) {
+      if (!cart[id]) return;
+      cart[id] += delta;
+      if (cart[id] <= 0) delete cart[id];
+      renderCart();
+    };
+
+    function renderCart() {
+      const entries = Object.entries(cart);
+      let total = 0;
+      let count = 0;
+
+      if (entries.length === 0) {
+        orderItemsContainer.innerHTML = `<p class="font-body-sm text-body-sm text-on-surface-variant text-center py-8">Your order bag is empty. Add items from our menu.</p>`;
+        checkoutBtn.disabled = true;
+      } else {
+        orderItemsContainer.innerHTML = entries.map(([id, qty]) => {
+          const item = menuItems.find(m => m.id === Number(id));
+          total += item.price * qty;
+          count += qty;
+          return `
+            <div class="flex items-center justify-between bg-surface-container-low p-4 rounded-xl">
+              <div>
+                <p class="font-title-md text-title-md text-primary-container">${item.name}</p>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">₹${item.price} × ${qty}</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="updateQty(${item.id}, -1)" class="w-8 h-8 rounded-lg bg-surface flex items-center justify-center text-primary-container hover:bg-surface-container">
+                  <span class="material-symbols-outlined text-[18px]" data-icon="remove">remove</span>
+                </button>
+                <span class="font-label-lg text-label-lg w-5 text-center">${qty}</span>
+                <button type="button" onclick="updateQty(${item.id}, 1)" class="w-8 h-8 rounded-lg bg-surface flex items-center justify-center text-primary-container hover:bg-surface-container">
+                  <span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }).join("");
+        checkoutBtn.disabled = false;
+      }
+
+      orderTotalEl.textContent = `₹${total}`;
+      menuCartCount.textContent = count;
+      if (count > 0) {
+        cartCountBadge.textContent = count;
+        cartCountBadge.classList.remove("hidden");
+      } else {
+        cartCountBadge.classList.add("hidden");
+      }
+    }
+
+    function openDrawer() {
+      orderDrawer.classList.remove("hidden");
+    }
+    function closeDrawer() {
+      orderDrawer.classList.add("hidden");
+    }
+
+    document.getElementById("open-order-btn").addEventListener("click", openDrawer);
+    document.getElementById("menu-open-drawer-btn").addEventListener("click", openDrawer);
+    document.getElementById("close-order-btn").addEventListener("click", closeDrawer);
+    orderDrawer.addEventListener("click", (e) => {
+      if (e.target === orderDrawer) closeDrawer();
+    });
+
+    checkoutBtn.addEventListener("click", () => {
+      for (const key in cart) delete cart[key];
+      renderCart();
+      checkoutConfirm.classList.remove("hidden");
+    });
+
+    // Mobile menu toggle
+    const mobileToggle = document.getElementById("mobile-menu-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+    mobileToggle.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+    });
+
+    // Reservation form
+    document.getElementById("reservation-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("res-name").value;
+      const date = document.getElementById("res-date").value;
+      const time = document.getElementById("res-time").value;
+      const guests = document.getElementById("res-guests").value;
+      document.getElementById("reservation-summary").textContent =
+        `Thank you, ${name}. Your table for ${guests} on ${date} at ${time} is confirmed.`;
+      document.getElementById("reservation-success").classList.remove("hidden");
+      e.target.reset();
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("visible");
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    renderMenu();
+  </script>
+</body></html>
